@@ -1,4 +1,4 @@
-# HK regional exit (geo-hk) — aliyun-hk in NetworkTurbo.
+# HK regional exit (geo-hk) — immtel-hk in NetworkTurbo.
 # Domain-only. IP CIDRs live in geo-hk-ip.yaml (route only; never DNS).
 # Includes Wi-Fi Calling ePDG, carrier sites and HSBC HK.
 # Base: HenryChiao wificalling-hk.list
