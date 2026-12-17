@@ -11,6 +11,9 @@ payload:
   - DOMAIN-SUFFIX,pixiv-recommend.net
   - DOMAIN-SUFFIX,pixivision.net
   - DOMAIN-SUFFIX,pximg.net
+  - DOMAIN-SUFFIX,dlsite.com
+  - DOMAIN-SUFFIX,chobit.cc
+  - DOMAIN-SUFFIX,ci-en.net
   - DOMAIN-SUFFIX,dmm.com
   - DOMAIN-SUFFIX,dmm-extension.com
   - DOMAIN-SUFFIX,dmmapis.com

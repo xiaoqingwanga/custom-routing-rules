@@ -55,7 +55,9 @@ Apple / Steam 下载 CDN 已合并进 `custom-direct`，见下方对应 SOP。
 ## 日本地区域名维护
 
 `geo-jp` 覆盖 .jp 及选定的日本服务。共享 CDN 只添加完整主机名，Clash 的 DOMAIN 与 DOMAIN-SUFFIX 分别对应 sing-box 的 domain 和 domain_suffix。两份文件同步更新。
-定期巡检对照 [MetaCubeX geosite](https://github.com/MetaCubeX/meta-rules-dat/tree/meta/geo/geosite) 的 pixiv、dmm、niconico、abema、tver，报告未覆盖、上游移除、双格式差异和必备域名缺失。新增域名须人工复核，避免扩大到无关服务和广告平台。已审阅的排除项由巡检脚本维护。日本规则不参与下方 Wi-Fi Calling 检查。
+TVer、d 动漫商店和 U-NEXT 的主要域名已由 .jp 覆盖。DLsite 补充 dlsite.com（含 Play）、chobit.cc（试听预览）和 ci-en.net（创作者页面）。
+
+定期巡检对照 [MetaCubeX geosite](https://github.com/MetaCubeX/meta-rules-dat/tree/meta/geo/geosite) 的 pixiv、dmm、niconico、abema、tver、dlsite、unext，报告未覆盖、上游移除、双格式差异和必备域名缺失。新增域名须人工复核，避免扩大到无关服务和广告平台。已审阅的排除项由巡检脚本维护。日本规则不参与下方 Wi-Fi Calling 检查。
 
 ## SOP: 定期更新地区出口（geo-*）/ Apple location
 
