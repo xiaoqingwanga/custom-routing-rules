@@ -4,7 +4,7 @@ Personal domain exceptions for Clash / sing-box. **Rules only — no proxy crede
 
 | Path | Consumer |
 |------|----------|
-| `clash/custom-{direct,reject,proxy,ai}.yaml` | Mihomo / Stash `rule-providers` (`behavior: domain`) |
+| `clash/custom-{direct,reject,proxy}.yaml` | Mihomo / Stash `rule-providers` (`behavior: domain`) |
 | `clash/geo-sg.yaml` | Mihomo / Stash (`behavior: classical`) — SG regional sites |
 | `clash/heavy-proxy.yaml` | Mihomo / Stash (`behavior: domain`) — high-bandwidth sites |
 | `clash/geo-*.yaml`, `clash/apple-location.yaml` | Mihomo / Stash (`behavior: classical`); `geo-*-ip.yaml` 仅 IP，只给路由 |
@@ -22,14 +22,13 @@ Consumers pull by their configured `interval`. NetworkTurbo's current router is 
 | `custom-reject` | → REJECT |
 | `scheduled-block` | Domains whose access is controlled by a consumer-side time schedule |
 | `custom-proxy` | → default `proxy` |
-| `custom-ai` | → same `ai` group as AI services（如 syosetu.com） |
 | `heavy-proxy` | → high-bandwidth proxy bucket（需要大流量代理的站点） |
 | `geo-us` | ruleset only — not wired yet（域名：US ePDG / 运营商站） |
 | `geo-us-ip` | ruleset only — not wired yet（仅 IP；**只进路由，禁止进 DNS**） |
 | `geo-uk` | → UK regional outbound（域名：UK ePDG / 运营商站 / Krak；iFAST 用 `geosite:ifast` 在 consumer 配置分组） |
 | `geo-uk-ip` | → UK regional outbound（仅 IP；**只进路由，禁止进 DNS**） |
 | `geo-sg` | → SG regional outbound（域名） |
-| `geo-jp` | → JP regional outbound（仅域名，保留 custom-ai、Google、AI 等优先规则） |
+| `geo-jp` | → JP regional outbound（仅域名，含 syosetu.com 及子域名，保留 Google、AI 等优先规则） |
 | `geo-de` | → DE regional outbound（域名：DE ePDG / 运营商站；N26 用 `geosite:n26` 在 consumer 配置分组） |
 | `geo-de-ip` | → DE regional outbound（仅 IP；**只进路由，禁止进 DNS**） |
 | `apple-location` | → Apple location outbound（独立桶） |
@@ -56,7 +55,7 @@ Apple / Steam 下载 CDN 已合并进 `custom-direct`，见下方对应 SOP。
 ## 日本地区域名维护
 
 `geo-jp` 覆盖 .jp 及选定的日本服务。共享 CDN 只添加完整主机名，Clash 的 DOMAIN 与 DOMAIN-SUFFIX 分别对应 sing-box 的 domain 和 domain_suffix。两份文件同步更新。
-定期巡检对照 [MetaCubeX geosite](https://github.com/MetaCubeX/meta-rules-dat/tree/meta/geo/geosite) 的 pixiv、dmm、niconico、abema、tver，报告未覆盖、上游移除、双格式差异和 custom-ai 重叠。新增域名须人工复核，避免扩大到无关服务和广告平台。已审阅的排除项由巡检脚本维护。日本规则不参与下方 Wi-Fi Calling 检查。
+定期巡检对照 [MetaCubeX geosite](https://github.com/MetaCubeX/meta-rules-dat/tree/meta/geo/geosite) 的 pixiv、dmm、niconico、abema、tver，报告未覆盖、上游移除、双格式差异和必备域名缺失。新增域名须人工复核，避免扩大到无关服务和广告平台。已审阅的排除项由巡检脚本维护。日本规则不参与下方 Wi-Fi Calling 检查。
 
 ## SOP: 定期更新地区出口（geo-*）/ Apple location
 
