@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "jp",
+        "booth.pm",
+        "fanbox.cc",
+        "pixiv.help",
+        "pixiv.me",
+        "pixiv.net",
+        "pixiv.org",
+        "pixiv-recommend.net",
+        "pixivision.net",
+        "pximg.net",
+        "dmm.com",
+        "dmm-extension.com",
+        "dmmapis.com",
+        "dmmrex.com",
+        "nico",
+        "nico.ms",
+        "niconico.com",
+        "abema-tv.com",
+        "abema.tv",
+        "abema.io"
+      ],
+      "domain": [
+        "abematv.akamaized.net",
+        "ds-linear-abematv.akamaized.net",
+        "ds-vod-abematv.akamaized.net",
+        "linear-abematv.akamaized.net",
+        "vod-abematv.akamaized.net"
+      ]
+    }
+  ]
+}
