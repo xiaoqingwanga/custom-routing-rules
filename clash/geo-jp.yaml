@@ -1,6 +1,7 @@
 # Japanese sites and selected services. Match shared CDN hosts exactly.
 payload:
   - DOMAIN-SUFFIX,jp
+  - DOMAIN-SUFFIX,syosetu.com
   - DOMAIN-SUFFIX,booth.pm
   - DOMAIN-SUFFIX,fanbox.cc
   - DOMAIN-SUFFIX,pixiv.help
