@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "att.com",
+        "redirect.ultra.me",
+        "t-mobile.com",
+        "ultramobile.com",
+        "verizon.com",
+        "verizonwireless.com"
+      ]
+    }
+  ]
+}

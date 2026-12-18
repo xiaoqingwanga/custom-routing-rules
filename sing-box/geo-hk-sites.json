@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "1010.com.hk",
+        "csl.com.hk",
+        "hkt.com",
+        "hsbc.com.hk",
+        "one2free.com.hk",
+        "smartone.com",
+        "three.com.hk"
+      ]
+    }
+  ]
+}

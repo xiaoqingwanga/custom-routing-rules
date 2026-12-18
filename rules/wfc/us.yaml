@@ -1,0 +1,30 @@
+# Operator gateways and route-only IP ranges. Retain explicit ePDG names for DNS checks.
+operators:
+  - name: "AT&T"
+    suffix:
+      - epdg.epc.att.net
+      - epdg.epc.att-idns.net
+      - sentitlement2.mobile.att.net
+      - vvm.mobile.att.net
+    cidr:
+      - 107.122.31.0/24
+  - name: "T-Mobile / Ultra Mobile / Helium Mobile"
+    suffix:
+      - crl.t-mobile.com
+      - eas3.msg.t-mobile.com
+      - epdg.epc.mnc240.mcc310.pub.3gppnetwork.org
+      - epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+      - mascns.t-mobile.com
+      - ns.sipgeo.t-mobile.com
+      - epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org
+      - ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org
+      - ss.epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org
+    cidr:
+      - 206.29.177.36/32
+      - 208.54.0.0/16
+      - 66.94.0.0/19
+  - name: "Verizon"
+    suffix:
+      - wo.vzwwo.com
+    cidr:
+      - 141.207.0.0/16

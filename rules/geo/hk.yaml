@@ -1,0 +1,11 @@
+# Consumer sites. Wi-Fi Calling endpoints are maintained separately.
+suffix:
+  - three.com.hk
+  - hkt.com
+  - csl.com.hk
+  - 1010.com.hk
+  - one2free.com.hk
+  - smartone.com
+  - hsbc.com.hk
+priority_suffix:
+  - hk.chinamobile.com

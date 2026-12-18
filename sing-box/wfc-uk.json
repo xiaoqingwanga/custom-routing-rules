@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "config.rcs.mnc033.mcc234.jibecloud.net",
+        "entsrv-uk.vodafone.com",
+        "epdg.epc.mnc001.mcc230.pub.3gppnetwork.org",
+        "epdg.epc.mnc010.mcc234.pub.3gppnetwork.org",
+        "epdg.epc.mnc015.mcc234.pub.3gppnetwork.org",
+        "epdg.epc.mnc020.mcc234.pub.3gppnetwork.org",
+        "epdg.epc.mnc030.mcc234.pub.3gppnetwork.org",
+        "epdg.epc.mnc033.mcc234.pub.3gppnetwork.org",
+        "epdg.epc.mnc071.mcc234.pub.3gppnetwork.org",
+        "vuk-gto.prod.ondemandconnectivity.com"
+      ]
+    }
+  ]
+}

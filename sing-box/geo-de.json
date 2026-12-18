@@ -3,25 +3,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "epdg.epc.mnc001.mcc262.pub.3gppnetwork.org",
-        "telekom.de",
-        "t-online.de",
-        "epdg.epc.mnc002.mcc262.pub.3gppnetwork.org",
-        "epdg.epc.drz1.vodafone-ip.de",
-        "epdg.epc.mnc009.mcc262.pub.3gppnetwork.org",
-        "vodafone.de",
-        "vodafone-ip.de",
+        "1und1.de",
         "arcor-ip.de",
-        "epdg.epc.mnc003.mcc262.pub.3gppnetwork.org",
-        "epdg.epc.mnc007.mcc262.pub.3gppnetwork.org",
+        "lebara.com",
+        "lebara.de",
         "o2.de",
         "o2online.de",
-        "epdg.epc.mnc023.mcc262.pub.3gppnetwork.org",
-        "epdg.epc.mnc043.mcc262.pub.3gppnetwork.org",
-        "1und1.de",
+        "t-online.de",
+        "telekom.de",
+        "vodafone-ip.de",
+        "vodafone.de",
+        "epdg.epc.drz1.vodafone-ip.de",
+        "epdg.epc.mnc001.mcc262.pub.3gppnetwork.org",
+        "epdg.epc.mnc002.mcc262.pub.3gppnetwork.org",
+        "epdg.epc.mnc003.mcc262.pub.3gppnetwork.org",
+        "epdg.epc.mnc007.mcc262.pub.3gppnetwork.org",
+        "epdg.epc.mnc009.mcc262.pub.3gppnetwork.org",
         "epdg.epc.mnc014.mcc262.pub.3gppnetwork.org",
-        "lebara.de",
-        "lebara.com"
+        "epdg.epc.mnc023.mcc262.pub.3gppnetwork.org",
+        "epdg.epc.mnc043.mcc262.pub.3gppnetwork.org"
       ]
     }
   ]

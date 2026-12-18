@@ -1,0 +1,8 @@
+# Consumer sites. Wi-Fi Calling endpoints are maintained separately.
+suffix:
+  - att.com
+  - t-mobile.com
+  - redirect.ultra.me
+  - ultramobile.com
+  - verizon.com
+  - verizonwireless.com

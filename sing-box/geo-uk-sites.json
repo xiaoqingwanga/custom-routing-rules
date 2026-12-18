@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cmlink.com",
+        "ee.co.uk",
+        "giffgaff.com",
+        "krak.app",
+        "o2.co.uk",
+        "three.co.uk",
+        "vodafone.co.uk",
+        "voxi.co.uk"
+      ]
+    }
+  ]
+}

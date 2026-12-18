@@ -1,0 +1,12 @@
+# Consumer sites. Wi-Fi Calling endpoints are maintained separately.
+suffix:
+  - vodafone.co.uk
+  - ee.co.uk
+  - cmlink.com
+  - giffgaff.com
+  - o2.co.uk
+  - three.co.uk
+  - voxi.co.uk
+  - krak.app
+priority_suffix:
+  - ctexcel.com

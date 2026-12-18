@@ -1,0 +1,4 @@
+# Always refuse these domains.
+suffix:
+  - tieba.baidu.com
+  - sicau.edu.cn

@@ -1,0 +1,32 @@
+# Only downloads and explicit exceptions. Keep Apple store, login and Steam community outside this policy.
+suffix:
+  - windowsupdate.com
+  - xboxlive.com
+  - msftconnecttest.com
+  - allawnofs.com
+  - teleport.sh
+  - irisyyds.top
+  - iris520.vip
+  - download.nvidia.com
+  - mzstatic.com
+  - cdn-apple.com
+  - icloud-content.com
+  - steamcontent.com
+  - steamserver.net
+domain:
+  - dl.delivery.mp.microsoft.com
+  - tlu.dl.delivery.mp.microsoft.com
+  - ota-downloads.nvidia.com
+  - gfwsl.geforce.com
+  - appldnld.apple.com
+  - swcdn.apple.com
+  - swdist.apple.com
+  - swdownload.apple.com
+  - oscdn.apple.com
+  - osrecovery.apple.com
+  - download.developer.apple.com
+  - devimages-cdn.apple.com
+  - audiocontentdownload.apple.com
+  - sylvan.apple.com
+  - playground-cdn.apple.com
+  - playground-assets-cdn.apple.com

@@ -1,0 +1,23 @@
+name: Rules
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 2'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: ruby scripts/validate.rb
+      - run: ruby tests/rules_test.rb
+      - name: Review upstream changes and Wi-Fi Calling gateways
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: ruby scripts/review.rb

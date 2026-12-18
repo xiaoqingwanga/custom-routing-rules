@@ -1,0 +1,40 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "appldnld.apple.com",
+        "audiocontentdownload.apple.com",
+        "devimages-cdn.apple.com",
+        "dl.delivery.mp.microsoft.com",
+        "download.developer.apple.com",
+        "gfwsl.geforce.com",
+        "oscdn.apple.com",
+        "osrecovery.apple.com",
+        "ota-downloads.nvidia.com",
+        "playground-assets-cdn.apple.com",
+        "playground-cdn.apple.com",
+        "swcdn.apple.com",
+        "swdist.apple.com",
+        "swdownload.apple.com",
+        "sylvan.apple.com",
+        "tlu.dl.delivery.mp.microsoft.com"
+      ],
+      "domain_suffix": [
+        "allawnofs.com",
+        "cdn-apple.com",
+        "download.nvidia.com",
+        "icloud-content.com",
+        "iris520.vip",
+        "irisyyds.top",
+        "msftconnecttest.com",
+        "mzstatic.com",
+        "steamcontent.com",
+        "steamserver.net",
+        "teleport.sh",
+        "windowsupdate.com",
+        "xboxlive.com"
+      ]
+    }
+  ]
+}

@@ -3,25 +3,25 @@
   "rules": [
     {
       "domain_suffix": [
-        "entsrv-uk.vodafone.com",
-        "epdg.epc.mnc015.mcc234.pub.3gppnetwork.org",
-        "vuk-gto.prod.ondemandconnectivity.com",
+        "cmlink.com",
+        "ee.co.uk",
+        "giffgaff.com",
+        "krak.app",
+        "o2.co.uk",
+        "three.co.uk",
         "vodafone.co.uk",
+        "voxi.co.uk",
+        "ctexcel.com",
+        "config.rcs.mnc033.mcc234.jibecloud.net",
+        "entsrv-uk.vodafone.com",
+        "epdg.epc.mnc001.mcc230.pub.3gppnetwork.org",
+        "epdg.epc.mnc010.mcc234.pub.3gppnetwork.org",
+        "epdg.epc.mnc015.mcc234.pub.3gppnetwork.org",
+        "epdg.epc.mnc020.mcc234.pub.3gppnetwork.org",
         "epdg.epc.mnc030.mcc234.pub.3gppnetwork.org",
         "epdg.epc.mnc033.mcc234.pub.3gppnetwork.org",
         "epdg.epc.mnc071.mcc234.pub.3gppnetwork.org",
-        "config.rcs.mnc033.mcc234.jibecloud.net",
-        "ee.co.uk",
-        "ctexcel.com",
-        "epdg.epc.mnc001.mcc230.pub.3gppnetwork.org",
-        "cmlink.com",
-        "giffgaff.com",
-        "o2.co.uk",
-        "epdg.epc.mnc010.mcc234.pub.3gppnetwork.org",
-        "epdg.epc.mnc020.mcc234.pub.3gppnetwork.org",
-        "three.co.uk",
-        "voxi.co.uk",
-        "krak.app"
+        "vuk-gto.prod.ondemandconnectivity.com"
       ]
     }
   ]

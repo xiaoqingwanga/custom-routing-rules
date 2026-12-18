@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "1und1.de",
+        "arcor-ip.de",
+        "lebara.com",
+        "lebara.de",
+        "o2.de",
+        "o2online.de",
+        "t-online.de",
+        "telekom.de",
+        "vodafone-ip.de",
+        "vodafone.de"
+      ]
+    }
+  ]
+}

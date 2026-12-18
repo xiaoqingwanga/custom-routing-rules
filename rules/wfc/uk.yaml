@@ -1,0 +1,40 @@
+# Operator gateways and route-only IP ranges. Retain explicit ePDG names for DNS checks.
+operators:
+  - name: "Vodafone UK"
+    suffix:
+      - entsrv-uk.vodafone.com
+      - epdg.epc.mnc015.mcc234.pub.3gppnetwork.org
+      - vuk-gto.prod.ondemandconnectivity.com
+    cidr:
+      - 88.82.0.0/19
+  - name: "EE"
+    suffix:
+      - epdg.epc.mnc030.mcc234.pub.3gppnetwork.org
+      - epdg.epc.mnc033.mcc234.pub.3gppnetwork.org
+      - epdg.epc.mnc071.mcc234.pub.3gppnetwork.org
+      - config.rcs.mnc033.mcc234.jibecloud.net
+    cidr:
+      - 31.94.0.0/16
+  # Czech network code. Keep historical routing pending SIM verification.
+  - name: "MCC 230 MNC 001 (legacy regional assignment)"
+    suffix:
+      - epdg.epc.mnc001.mcc230.pub.3gppnetwork.org
+    cidr:
+      - 62.141.11.0/24
+  - name: "O2"
+    suffix:
+      - epdg.epc.mnc010.mcc234.pub.3gppnetwork.org
+    cidr:
+      - 87.194.0.0/19
+      - 87.194.88.0/23
+  - name: "3UK"
+    suffix:
+      - epdg.epc.mnc020.mcc234.pub.3gppnetwork.org
+    cidr:
+      - 185.153.236.0/22
+  - name: "CMLink UK"
+    cidr:
+      - 46.68.0.0/17
+  - name: "VOXI"
+    cidr:
+      - 148.252.160.0/19

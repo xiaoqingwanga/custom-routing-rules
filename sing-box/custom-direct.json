@@ -2,49 +2,38 @@
   "version": 3,
   "rules": [
     {
-      "domain_suffix": [
-        "windowsupdate.com",
-        "xboxlive.com",
-        "msftconnecttest.com",
-        "allawnofs.com",
-        "teleport.sh",
-        "irisyyds.top",
-        "iris520.vip",
-        "download.nvidia.com"
-      ],
       "domain": [
-        "dl.delivery.mp.microsoft.com",
-        "tlu.dl.delivery.mp.microsoft.com",
-        "developer.download.nvidia.com",
-        "international.download.nvidia.com",
-        "us.download.nvidia.com",
-        "ota-downloads.nvidia.com",
-        "gfwsl.geforce.com"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "mzstatic.com",
-        "cdn-apple.com",
-        "icloud-content.com",
         "appldnld.apple.com",
+        "audiocontentdownload.apple.com",
+        "devimages-cdn.apple.com",
+        "dl.delivery.mp.microsoft.com",
+        "download.developer.apple.com",
+        "gfwsl.geforce.com",
+        "oscdn.apple.com",
+        "osrecovery.apple.com",
+        "ota-downloads.nvidia.com",
+        "playground-assets-cdn.apple.com",
+        "playground-cdn.apple.com",
         "swcdn.apple.com",
         "swdist.apple.com",
         "swdownload.apple.com",
-        "oscdn.apple.com",
-        "osrecovery.apple.com",
-        "download.developer.apple.com",
-        "devimages-cdn.apple.com",
-        "audiocontentdownload.apple.com",
         "sylvan.apple.com",
-        "playground-cdn.apple.com",
-        "playground-assets-cdn.apple.com"
-      ]
-    },
-    {
+        "tlu.dl.delivery.mp.microsoft.com"
+      ],
       "domain_suffix": [
+        "allawnofs.com",
+        "cdn-apple.com",
+        "download.nvidia.com",
+        "icloud-content.com",
+        "iris520.vip",
+        "irisyyds.top",
+        "msftconnecttest.com",
+        "mzstatic.com",
         "steamcontent.com",
-        "steamserver.net"
+        "steamserver.net",
+        "teleport.sh",
+        "windowsupdate.com",
+        "xboxlive.com"
       ]
     }
   ]

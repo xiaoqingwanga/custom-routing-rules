@@ -1,0 +1,7 @@
+# Explicit international access exceptions, including overrides of country classification.
+suffix:
+  - alibabacloud.com
+  - bing.com
+  - captchacdn.cloudcachetci.com
+  - tencentcloud.com
+  - z.ai

@@ -1,0 +1,4 @@
+# Apple location services, separate from account and download traffic.
+suffix:
+  - gspe1-ssl.ls.apple.com
+  - gspe79-ssl.ls.apple.com

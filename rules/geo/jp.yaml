@@ -1,0 +1,33 @@
+# Japanese content. Use exact domain names for shared CDN hosts.
+suffix:
+  - jp
+  - syosetu.com
+  - booth.pm
+  - fanbox.cc
+  - pixiv.help
+  - pixiv.me
+  - pixiv.net
+  - pixiv.org
+  - pixiv-recommend.net
+  - pixivision.net
+  - pximg.net
+  - dlsite.com
+  - chobit.cc
+  - ci-en.net
+  - dmm.com
+  - dmm-extension.com
+  - dmmapis.com
+  - dmmrex.com
+  - nico
+  - niconico.com
+  - abema-tv.com
+  - abema.tv
+  - abema.io
+domain:
+  - abematv.akamaized.net
+  - ds-linear-abematv.akamaized.net
+  - ds-vod-abematv.akamaized.net
+  - linear-abematv.akamaized.net
+  - vod-abematv.akamaized.net
+priority_suffix:
+  - nico.ms

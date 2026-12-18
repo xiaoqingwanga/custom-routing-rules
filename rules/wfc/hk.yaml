@@ -1,0 +1,35 @@
+# Operator gateways and route-only IP ranges. Retain explicit ePDG names for DNS checks.
+operators:
+  - name: "3HK"
+    suffix:
+      - wlan.three.com.hk
+      - wlan.datapath.three.com.hk
+      - device.three.com.hk
+      - epdg.epc.mnc000.mcc454.pub.3gppnetwork.org
+      - hhk.prod.ondemandconnectivity.com
+  - name: "HKT / CSL / 1010 / One2Free"
+    suffix:
+      - csl.prod.ondemandconnectivity.com
+      - epdg.epc.mnc010.mcc454.pub.3gppnetwork.org
+      - epdg.epc.mnc016.mcc454.pub.3gppnetwork.org
+      - epdg.epc.mnc019.mcc454.pub.3gppnetwork.org
+    cidr:
+      - 120.88.224.0/24
+      - 120.88.240.0/24
+      - 4.209.41.0/24
+  - name: "SmarTone"
+    suffix:
+      - epdg.epc.mnc006.mcc454.pub.3gppnetwork.org
+    cidr:
+      - 180.219.134.18/32
+      - 180.219.135.18/32
+  - name: "CMHK"
+    suffix:
+      - epdg.epc.mnc012.mcc454.pub.3gppnetwork.org
+    cidr:
+      - 182.239.86.1/32
+      - 182.239.118.1/32
+  - name: "Regional ranges"
+    cidr:
+      - 203.145.80.0/20
+      - 124.217.128.0/18

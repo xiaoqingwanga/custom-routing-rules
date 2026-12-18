@@ -3,26 +3,26 @@
   "rules": [
     {
       "domain_suffix": [
-        "epdg.epc.att.net",
-        "epdg.epc.att-idns.net",
-        "sentitlement2.mobile.att.net",
-        "vvm.mobile.att.net",
         "att.com",
+        "redirect.ultra.me",
+        "t-mobile.com",
+        "ultramobile.com",
+        "verizon.com",
+        "verizonwireless.com",
         "crl.t-mobile.com",
         "eas3.msg.t-mobile.com",
+        "epdg.epc.att-idns.net",
+        "epdg.epc.att.net",
+        "epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org",
         "epdg.epc.mnc240.mcc310.pub.3gppnetwork.org",
         "epdg.epc.mnc260.mcc310.pub.3gppnetwork.org",
         "mascns.t-mobile.com",
         "ns.sipgeo.t-mobile.com",
-        "t-mobile.com",
-        "redirect.ultra.me",
-        "epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org",
-        "ultramobile.com",
-        "ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org",
+        "sentitlement2.mobile.att.net",
         "ss.epdg.epc.geo.mnc260.mcc310.pub.3gppnetwork.org",
-        "wo.vzwwo.com",
-        "verizon.com",
-        "verizonwireless.com"
+        "ss.epdg.epc.mnc260.mcc310.pub.3gppnetwork.org",
+        "vvm.mobile.att.net",
+        "wo.vzwwo.com"
       ]
     }
   ]

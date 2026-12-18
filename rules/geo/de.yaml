@@ -1,0 +1,12 @@
+# Consumer sites. Wi-Fi Calling endpoints are maintained separately.
+suffix:
+  - telekom.de
+  - t-online.de
+  - vodafone.de
+  - vodafone-ip.de
+  - arcor-ip.de
+  - o2.de
+  - o2online.de
+  - 1und1.de
+  - lebara.de
+  - lebara.com
