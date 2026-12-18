@@ -37,6 +37,26 @@ class RulesTest < Minitest::Test
     assert_includes model.sets["wfc-hk-ip"], ["cidr", "180.219.135.18/32"]
   end
 
+  def test_clash_domain_variants
+    model = book
+    model.build
+    paths = model.files.keys.grep(/-domain\.yaml$/)
+    expected = model.sets.keys.grep(/-sites$|-priority$|^wfc-[a-z]{2}$|^apple-location$/)
+    assert_equal expected.map { |key| "clash/#{key}-domain.yaml" }.sort, paths.sort
+    expected.each do |key|
+      old = YAML.safe_load(model.files.fetch("clash/#{key}.yaml")).fetch("payload")
+      new_rows = YAML.safe_load(model.files.fetch("clash/#{key}-domain.yaml")).fetch("payload")
+      assert old.all? { |row| row.start_with?("DOMAIN,", "DOMAIN-SUFFIX,") }
+      assert_equal old.map { |row| row.sub("DOMAIN-SUFFIX,", "+.").sub("DOMAIN,", "") }, new_rows
+    end
+    file = File.join(@root, "clash/geo-jp-sites-domain.yaml")
+    data = File.read(file)
+    assert_includes YAML.safe_load(data)["payload"], "abematv.akamaized.net"
+    File.write(file, data.sub("abematv.akamaized.net", "+.abematv.akamaized.net"))
+    assert_raises(RuntimeError) { model.validate }
+    assert_raises(RuntimeError) { model.clash_yaml([["cidr", "192.0.2.0/24"]], true) }
+  end
+
   def test_semantics
     sets = book.sets
     %w[appldnld swcdn swdist swdownload oscdn osrecovery download.developer devimages-cdn

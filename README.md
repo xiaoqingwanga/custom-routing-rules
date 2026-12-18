@@ -24,7 +24,7 @@ git diff --stat
 | `rules/wfc/xx.yaml` | 按运营商维护网关和网段 | `wfc-xx`、`wfc-xx-ip` |
 | `rules/service/apple-location.yaml` | Apple 定位 | `apple-location` |
 
-`clash/<名称>.yaml` 的五类 policy 使用 domain 行为，其余为 classical。对应 `sing-box/<名称>.json` 使用 source 格式。兼容路径 `custom-reject`、`scheduled-block`、`custom-direct`、`custom-proxy`、`heavy-proxy` 继续输出相同规则。`geo-xx` 包含地区网站、优先例外与 WFC 域名，`geo-xx-ip` 与 `wfc-xx-ip` 相同。新消费者应选择拆分版，避免重复加载。
+`clash/<名称>.yaml` 的五类 policy 使用 domain 行为，其余原路径保持 classical。地区网站、优先例外、WFC 域名和 Apple 定位额外生成 `clash/<名称>-domain.yaml`，新客户端的 DNS 与路由共用此文件并设置 `behavior: domain`。精确主机保留原名，后缀使用 `+.`，IP 继续使用原路径与 `no-resolve`。切换格式时同时更换缓存路径。对应 `sing-box/<名称>.json` 使用 source 格式。兼容路径 `custom-reject`、`scheduled-block`、`custom-direct`、`custom-proxy`、`heavy-proxy` 继续输出相同规则。`geo-xx` 包含地区网站、优先例外与 WFC 域名，`geo-xx-ip` 与 `wfc-xx-ip` 相同。新消费者应选择拆分版，避免重复加载。
 
 ## 匹配语义
 
