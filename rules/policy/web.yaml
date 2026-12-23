@@ -1,4 +1,10 @@
 # Explicit international access exceptions, including overrides of country classification.
+domain:
+  - api.cloudflare.com
+  - challenges.cloudflare.com
+  - cloudflare.com
+  - dash.cloudflare.com
+  - www.cloudflare.com
 suffix:
   - alibabacloud.com
   - bing.com
